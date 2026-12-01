@@ -1,0 +1,12 @@
+services:
+  otterklasse:
+    build: .
+    ports: ["5000:5000"]
+    environment:
+      OTTER_SECRET: change-this-to-a-long-random-secret
+      OTTER_ADMIN_EMAIL: admin@otterklasse.local
+      OTTER_ADMIN_PASSWORD: ChangeMe123!
+    volumes:
+      - otter_data:/app/data
+volumes:
+  otter_data:
